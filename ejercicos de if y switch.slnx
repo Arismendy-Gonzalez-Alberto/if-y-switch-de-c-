@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="2.calificaciones/2.calificaciones.csproj" />
+  <Project Path="5.temp/5.temp.csproj" />
+  <Project Path="cajero/cajero.csproj" />
+  <Project Path="par-impar/par-impar.csproj" />
+</Solution>
